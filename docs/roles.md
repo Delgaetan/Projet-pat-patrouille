@@ -1,28 +1,13 @@
 # Rôles
-Dans cette UHC il y a Trois types de rôle différents : (gentil, solo, méchant)
 
+Dans cette UHC, il y a trois types de rôles : gentil, solo et méchant.
 
-(gentil):
+## Gentils
 
-<u>**Tracker**</u>
+??? success "Tracker"
+    - *Capacité* : **Ouïe**. Distance de conversation augmentée (il entend de plus loin).
+    - *Objet* : **Grapin**. Peut grappiner jusqu'à 15 blocs.
 
-*Capacité* : **Ouïe** 
-distance de conversation augmenté (il entend de plus loin)
-
-*Objet* : **Grapin**
-peut grabe jusqu'à 15 blocs
-
-
-
-<u>**Chase**</u>
-
-*capacité* : **Odorat**
-peut suivre les traces d'un joueur 10min (3/partie) avec un couldown d'une journée
-
-*capacité 2* : **Adrénaline**
-speed I pendant 3min après un kill
-
-
-
-??? info "Tracker"
-    - *Capacité* : **Ouïe**.
+??? success "Chase"
+    - *Capacité 1* : **Odorat**. Peut suivre les traces d'un joueur pendant 10 min (3 par partie), avec un cooldown d'une journée.
+    - *Capacité 2* : **Adrénaline**. Speed I pendant 3 min après un kill.
