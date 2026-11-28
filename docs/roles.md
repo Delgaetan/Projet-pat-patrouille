@@ -1,2 +1,10 @@
 # Rôles
-Liste des rôles du mode de jeu.
+Dans cette UHC il y a Trois types de rôle différents : (gentil, solo, méchant)
+
+
+(gentil):
+
+**Tracker**
+distance de conversation augmenté (il entend de plus loin)
+
+grapin pouvant grave jusqu'à 15 blocs
