@@ -4,7 +4,7 @@ Dans cette UHC, il y a trois camp : le camp Pat Patrouille, solo et le camp Hell
 
 ## Camp Pat Patrouille
 
-??? success "Rider"
+??? success "Ryder"
     - *Capacité* : **rassemblement de subconscient**. Peut écrire dans un chat vue que par la pat patrouille
     - *Capacité 2* : **Pat patrouille, Rassemblement!**. peut faire venir un joueur préalablement marqué dans la tour où il a force I et régénération 0.5 (2/partie)
 
