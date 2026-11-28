@@ -12,7 +12,7 @@ Dans cette UHC, il y a trois camp : le camp Pat Patrouille, solo et le camp Hell
 
 ??? success "Tracker"
     - *Capacité* : **Ouïe**. Distance de conversation augmentée (il entend de plus loin).
-    - *Objet* : **Grapin**. Peut grappiner jusqu'à 15 blocs.
+    - *Objet* : **Grapin**. Peut agripper jusqu'à 15 blocs.
 
 ??? success "Chase"
     - *Capacité 1* : **Odorat**. Peut suivre les traces d'un joueur pendant 10 min (3 par partie), avec un cooldown d'une journée.
