@@ -11,3 +11,7 @@ Dans cette UHC, il y a trois types de rôles : gentil, solo et méchant.
 ??? success "Chase"
     - *Capacité 1* : **Odorat**. Peut suivre les traces d'un joueur pendant 10 min (3 par partie), avec un cooldown d'une journée.
     - *Capacité 2* : **Adrénaline**. Speed I pendant 3 min après un kill.
+
+??? success "Everest"
+    - *Capacité* : **super saut**. Jump boost I (activation/désactivation).
+    -*Objet* : **Boule de neige**. Slowness 0.5 pendant 15s si touché par la boule
