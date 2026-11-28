@@ -5,8 +5,10 @@ Dans cette UHC, il y a trois camp : le camp Pat Patrouille, solo et le camp Hell
 ## Camp Gentils
 
 ??? success "Rider"
-    - *Capacité* : **rassemblement de subconscient**. Peut écrire dans un chat vue que par les chiens
+    - *Capacité* : **rassemblement de subconscient**. Peut écrire dans un chat vue que par les chiots
     - *Capacité 2* : **Pat patrouille, Rassemblement!**. peut faire venir un joueur préalablement marqué dans la tour où il a force I et régénération 0.5 (2/partie)
+
+<u>**CHIOTS**</u>
 
 ??? success "Tracker"
     - *Capacité* : **Ouïe**. Distance de conversation augmentée (il entend de plus loin).
