@@ -2,7 +2,7 @@
 
 Dans cette UHC, il y a trois types de rôles : gentil, solo et méchant.
 
-## Gentils
+## Camp Gentils
 
 ??? success "Tracker"
     - *Capacité* : **Ouïe**. Distance de conversation augmentée (il entend de plus loin).
@@ -15,3 +15,9 @@ Dans cette UHC, il y a trois types de rôles : gentil, solo et méchant.
 ??? success "Everest"
     - *Capacité* : **super saut**. Jump boost I (activation/désactivation).
     - *Objet* : **Boule de neige**. Slowness 0.5 pendant 15s si touché par la boule
+
+## Camp Hellinger
+
+??? danger "M.Hellinger"
+    - ....
+    - ....
