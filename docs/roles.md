@@ -4,8 +4,9 @@ Dans cette UHC il y a Trois types de rôle différents : (gentil, solo, méchant
 
 (gentil):
 
-**Tracker**
-Capacité :<u>Ouïe</u>
+<u>**Tracker**</u>
+*Capacité* : **Ouïe** 
 distance de conversation augmenté (il entend de plus loin)
 
-grapin pouvant grave jusqu'à 15 blocs
+*Objet* : **Grapin**
+peut grabe jusqu'à 15 blocs
