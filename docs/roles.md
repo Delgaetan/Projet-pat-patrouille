@@ -41,7 +41,7 @@ Dans cette UHC, il y a trois camp : le camp Pat Patrouille, solo et le camp Hell
 ??? success "Zouma"
     - *Capacité* 2 cœur d'absorption si Zouma est dans l'eau
     - *Capacité 2* dolphin grâce perma
-    - *Rôle* reçois un protégé et perd ses pouvoirs plus 3 cœur permanent si il meurt
+    - *Rôle* reçois un protégé (pouvant être chez l'ennemi) et perd ses pouvoirs plus 3 cœur permanent si il meurt
 
 ??? success "Rocky"
     - ....
