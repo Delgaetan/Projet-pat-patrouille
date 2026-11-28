@@ -50,12 +50,12 @@ Dans cette UHC, il y a trois camp : le camp Pat Patrouille, solo et le camp Hell
 ## Camp Hellinger
 
 ??? danger "M.Hellinger"
-    - *Capacité* : Vous devez récupérer des fragments de météorites disperser sur la map (jusqu'à 5),
-.1 fragment : speed 0.5 la nuit
-.2 fragments : speed 1 la nuit
-.3 fragments : régénération 0.3 la journée
-.4 fragments : speed 1 le jour
-.5 fragments : force 1 la journée et la nuit
+    - *Capacité* : Vous devez récupérer des fragments de météorites disperser sur la map (jusqu'à 5)
+    - 1 fragment : speed 0.5 la nuit
+    - 2 fragments : speed 1 la nuit
+    - 3 fragments : régénération 0.3 la journée
+    - 4 fragments : speed 1 le jour
+    - 5 fragments : force 1 la journée et la nuit
     - ....
 
 ## Camp Solo
