@@ -1,0 +1,8 @@
+site_name: UHC Pat patrouille 
+theme:
+  name: material
+  palette:
+    scheme: slate
+nav:
+  - Accueil: index.md
+  - Règles: regles.md
