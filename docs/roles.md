@@ -21,3 +21,8 @@ peut suivre les traces d'un joueur 10min (3/partie) avec un couldown d'une journ
 
 *capacité 2* : **Adrénaline**
 speed I pendant 3min après un kill
+
+
+
+??? info "Tracker"
+    - *Capacité* : **Ouïe**.
