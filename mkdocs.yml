@@ -6,3 +6,4 @@ theme:
 nav:
   - Accueil: index.md
   - Règles: regles.md
+  - Rôles: roles.md
