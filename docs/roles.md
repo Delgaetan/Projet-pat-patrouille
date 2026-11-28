@@ -11,3 +11,13 @@ distance de conversation augmenté (il entend de plus loin)
 
 *Objet* : **Grapin**
 peut grabe jusqu'à 15 blocs
+
+
+
+<u>**Chase**</u>
+
+*capacité* : **Odorat**
+peut suivre les traces d'un joueur 10min (3/partie) avec un couldown d'une journée
+
+*capacité 2* : **Adrénaline**
+speed I pendant 3min après un kill
