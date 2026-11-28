@@ -1,6 +1,6 @@
 # Rôles
 
-Dans cette UHC, il y a trois types de rôles : gentil, solo et méchant.
+Dans cette UHC, il y a trois camp : le camp Pat Patrouille, solo et le camp Hellinger.
 
 ## Camp Gentils
 
