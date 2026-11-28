@@ -22,6 +22,16 @@ Dans cette UHC, il y a trois camp : le camp Pat Patrouille, solo et le camp Hell
     - *Capacité* : **super saut**. Jump boost I (activation/désactivation).
     - *Objet* : **Boule de neige**. Slowness 0.5 pendant 15s si touché par la boule
 
+??? success "Rex"
+    - *Capacité* ....
+    - *Capacité 2* ....
+
+??? success "Stella"
+    - ....
+    - ....
+
+??? 
+
 ## Camp Hellinger
 
 ??? danger "M.Hellinger"
