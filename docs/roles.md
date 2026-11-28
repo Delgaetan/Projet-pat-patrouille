@@ -56,6 +56,5 @@ Dans cette UHC, il y a trois camp : le camp Pat Patrouille, solo et le camp Hell
     - 3 fragments : régénération 0.3 la journée
     - 4 fragments : speed 1 le jour
     - 5 fragments : force 1 la journée et la nuit
-    - ....
 
 ## Camp Solo
