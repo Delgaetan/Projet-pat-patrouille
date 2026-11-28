@@ -2,7 +2,7 @@
 
 Dans cette UHC, il y a trois camp : le camp Pat Patrouille, solo et le camp Hellinger.
 
-## Camp Gentils
+## Camp Pat Patrouille
 
 ??? success "Rider"
     - *Capacité* : **rassemblement de subconscient**. Peut écrire dans un chat vue que par les chiots
