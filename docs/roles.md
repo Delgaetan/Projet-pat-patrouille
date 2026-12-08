@@ -23,8 +23,8 @@ Dans cette UHC, il y a trois camp : le camp Pat Patrouille, solo et le camp Hell
     - *Objet* : **Boule de neige**. Slowness 0.5 pendant 15s si touché par la boule
 
 ??? success "Rex"
-    - ....
-    - ....
+    - *Capacité* : **au dela des forces**. lenteur I perma, 1/jour il peut avouir speed II pendant 2min et en meme temp il peut monter les blocs plus vite.
+    - *Capacité 2* : **Force mental**. régénération force quand il luis reste 2 cœurs et demi
 
 ??? success "Stella"
     - ....
