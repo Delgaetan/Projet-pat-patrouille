@@ -39,8 +39,8 @@ Dans cette UHC, il y a trois camp : le camp Pat Patrouille, solo et le camp Hell
     - ....
 
 ??? success "Zouma"
-    - *Capacité* : 2 cœur d'absorption si Zouma est dans l'eau
-    - *Capacité 2* : dolphin grâce perma
+    - *Capacité* : **Léon marchand** 2 cœur d'absorption si Zouma est dans l'eau
+    - *Capacité 2* : **pate palmé** dolphin grâce perma
     - *Rôle* : reçois un protégé (pouvant être chez l'ennemi) et perd ses pouvoirs plus 3 cœur permanent si il meurt
 
 ??? success "Rocky"
@@ -54,7 +54,7 @@ Dans cette UHC, il y a trois camp : le camp Pat Patrouille, solo et le camp Hell
     - ....
 
 ??? danger "Harold Hellinger"
-    - *Capacité* : Vous devez récupérer des fragments de météorites disperser sur la map (jusqu'à 5)
+    - *Capacité* : **Fragmentation** Vous devez récupérer des fragments de météorites disperser sur la map (jusqu'à 5)
     - 1 fragment : speed 0.5 la nuit
     - 2 fragments : speed 1 la nuit
     - 3 fragments : régénération 0.3 la journée
